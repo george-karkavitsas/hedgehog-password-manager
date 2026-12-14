@@ -66,7 +66,12 @@ h3{font-size:23px;line-height:1.3;letter-spacing:-.7px;margin-bottom:15px}
 .essentials-stack>div:nth-child(2){margin-left:8px;margin-right:-8px}.essentials-stack>div:nth-child(3){margin-left:16px;margin-right:-16px}
 .illustration-caption{display:block;text-align:right;font-size:8px;color:#91a08d}
 .master-card,.offline-card{display:flex;flex-direction:column}.master-card .card-top,.offline-card .card-top{margin-bottom:0}
-.password-art{margin:64px -3px 48px;display:flex;justify-content:space-between;align-items:center;border:1px solid #506541;border-radius:10px;background:linear-gradient(90deg,#263523,#172318);padding:18px;color:var(--accent);box-shadow:0 10px 35px #0003}.password-art>span{font-size:19px;letter-spacing:2px}.password-art .icon{width:20px;height:20px}
+.password-art{margin:64px -3px 48px;display:grid;row-gap:7px;border:1px solid #506541;border-radius:10px;background:linear-gradient(90deg,#263523,#172318);padding:18px;color:var(--accent);box-shadow:0 10px 35px #0003}
+.password-art-label{color:#d7e8d0;font-size:12px;font-weight:600;line-height:1.3}
+.pin-slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;width:min(100%,149px);margin-bottom:6px}
+.pin-slots>span{display:grid;place-items:center;aspect-ratio:1;border:1px solid #6a8554;border-radius:6px;background:#152217;font-size:11px;line-height:1}
+.passphrase-field{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:34px;padding:0 10px;border:1px solid #6a8554;border-radius:6px;background:#152217;font-size:12px;letter-spacing:1px;white-space:nowrap}
+.passphrase-field .icon{width:16px;height:16px;flex-shrink:0}
 .offline-art{display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;min-height:185px;margin:15px 0 11px}.offline-art>svg{fill:none;stroke:#a8cc85;stroke-width:.85;stroke-linecap:round;stroke-linejoin:round;width:74px;height:74px;opacity:.7}
 .offline-badge{display:flex;align-items:center;gap:6px;border:1px solid #3c5134;background:#1c2b1c;border-radius:20px;padding:5px 9px;margin-top:15px;font-size:9px;color:#b0c99c;}.offline-badge i{width:4px;height:4px;border-radius:50%;background:var(--accent)}
 .privacy{background:#edf0e7;color:#1c2b20}.privacy-layout{display:grid;grid-template-columns:1fr .95fr;gap:100px;align-items:center}.privacy .eyebrow{color:#536b45}.privacy h2{font-size:50px;line-height:1.16;margin-bottom:23px}.privacy h2 span{color:#5d7c42}
@@ -113,7 +118,7 @@ h3{font-size:23px;line-height:1.3;letter-spacing:-.7px;margin-bottom:15px}
 @media(max-width:1100px){
 .container{width:calc(100% - 64px)}.hero-inner{gap:0;grid-template-columns:1.15fr 1fr;min-height:550px}h1{font-size:64px;letter-spacing:-3px}.hero .eyebrow{font-size:8px;letter-spacing:.7px}.hero-description{font-size:15px;max-width:350px}.hero-actions{gap:18px}.hero-actions .text-link{font-size:11px}.button{font-size:12px;padding:16px}.button .icon{margin-left:3px}
 .hero-art{height:480px}.app-emblem{width:190px;height:190px;border-radius:44px;padding:12px}.app-emblem>img{border-radius:33px}.encryption-label{right:-5px;top:70px;padding:12px;gap:8px}.floating-label strong{font-size:10px}.label-overline{font-size:6px;letter-spacing:1px}.privacy-label{left:-8px;padding:12px;bottom:85px;font-size:10px}.privacy-label strong{font-size:10px}
-.trust-strip{padding:23px}.feature-card{padding:23px}.card-number{font-size:6px;letter-spacing:.8px}.feature-card h3{font-size:21px}.feature-card>p{font-size:12px}.password-art{padding:15px 10px}.password-art>span{font-size:16px}.privacy-layout{gap:55px}.privacy h2{font-size:43px}.encryption-diagram{padding:25px}.section-space{padding:90px 0}.section-heading>p{font-size:12px}.faq-layout{gap:45px}.download-panel{padding:50px;gap:40px}.download-panel h2{font-size:39px}.footer-top{gap:20px}.footer-top>p{display:none}
+.trust-strip{padding:23px}.feature-card{padding:23px}.card-number{font-size:6px;letter-spacing:.8px}.feature-card h3{font-size:21px}.feature-card>p{font-size:12px}.password-art{padding:15px 10px}.privacy-layout{gap:55px}.privacy h2{font-size:43px}.encryption-diagram{padding:25px}.section-space{padding:90px 0}.section-heading>p{font-size:12px}.faq-layout{gap:45px}.download-panel{padding:50px;gap:40px}.download-panel h2{font-size:39px}.footer-top{gap:20px}.footer-top>p{display:none}
 }
 @media(max-width:800px){
 .header-inner{min-height:78px}.brand{font-size:25px}#site-nav{gap:23px;font-size:12px}.nav-cta{padding:9px 12px}
@@ -137,7 +142,7 @@ h3{font-size:23px;line-height:1.3;letter-spacing:-.7px;margin-bottom:15px}
 .section-space{padding:60px 0}.eyebrow{font-size:8px;letter-spacing:1.6px;margin-bottom:17px}h2{font-size:32px;line-height:1.2;letter-spacing:-1.3px}.section-heading>p{font-size:12px;margin-top:18px}
 .feature-grid{gap:13px;grid-template-columns:1fr}.feature-card{padding:25px;border-radius:13px}.essentials-card{display:block;grid-column:auto}.feature-card h3{font-size:25px}.feature-card>p{font-size:13px}.card-top,.essentials-card .card-top{margin-bottom:24px}.essentials-stack{margin:26px 8px 10px 0}.illustration-caption{margin:0}
 .master-card,.offline-card{display:grid;grid-template-columns:1fr auto;gap:0 20px}.master-card .card-top,.offline-card .card-top{grid-column:1/-1;margin-bottom:25px}.master-card h3,.offline-card h3{grid-column:1;margin-bottom:14px}.master-card>p,.offline-card>p{grid-column:1/-1}
-.password-art{grid-column:2;grid-row:2;align-self:center;margin:0 -4px 12px -65px;padding:12px 10px;max-width:142px}.password-art>span{font-size:12px;letter-spacing:0}.password-art .icon{width:14px;height:14px;margin-left:12px}.master-card h3{max-width:160px}
+.password-art{grid-column:2;grid-row:2;align-self:center;margin:0 -4px 12px -65px;padding:12px 10px;max-width:142px}.master-card h3{max-width:160px}
 .offline-art{grid-column:2;grid-row:2;min-height:80px;margin:0 0 10px}.offline-art>svg{width:44px;height:44px}.offline-badge{font-size:6px;padding:3px 6px;margin-top:5px;gap:4px}.offline-badge i{width:3px;height:3px}
 .privacy h2{font-size:37px;letter-spacing:-1.5px}.section-intro{font-size:13px}.privacy-point{gap:13px}.privacy-point h3{font-size:12px}.privacy-point p{font-size:11px}.encryption-diagram{padding:23px 18px}.diagram-heading{font-size:6px;letter-spacing:1px}.factor{padding:13px 10px;gap:8px}.factor strong{font-size:10px}.factor small{font-size:6px}.factor-dots{font-size:11px;letter-spacing:2px}.factor-check{width:16px;height:16px}.diagram-icon{width:23px}.diagram-icon .icon{width:18px;height:18px}.encrypted-result{padding:22px}.encrypted-result h3{font-size:21px}.diagram-note{font-size:7px}
 
@@ -151,7 +156,7 @@ h3{font-size:23px;line-height:1.3;letter-spacing:-.7px;margin-bottom:15px}
 .qr-block>a,.qr-block>a:hover{transform:none}
 @media(max-width:800px) and (min-width:541px){.faq-layout h2 br:after{content:" "}}
 
-@media(max-width:360px){.master-card,.offline-card{display:flex}.master-card h3{max-width:none}.password-art{margin:12px 10px 26px;max-width:none;padding:17px}.password-art>span{font-size:16px;letter-spacing:2px}.offline-art{min-height:110px;margin:0 0 15px}}
+@media(max-width:360px){.master-card,.offline-card{display:flex}.master-card h3{max-width:none}.password-art{margin:12px 10px 26px;max-width:none;padding:17px}.offline-art{min-height:110px;margin:0 0 15px}}
 
 /* Consistent, level illustrations and content order across the feature cards. */
 .feature-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -166,7 +171,7 @@ h3{font-size:23px;line-height:1.3;letter-spacing:-.7px;margin-bottom:15px}
 .offline-art{width:100%;margin:0;min-height:0;grid-column:auto;grid-row:auto}
 .art-caption{font-size:10px;letter-spacing:.25px;line-height:1.8;max-width:410px;left:50%;transform:translateX(-50%);bottom:0}
 @media(max-width:1100px) and (min-width:801px){.feature-card{grid-template-rows:39px 60px 115px 220px;gap:22px}.password-art{padding:15px 10px}}
-@media(max-width:800px){.feature-grid{grid-template-columns:1fr}.feature-card{grid-template-rows:39px auto auto 220px;gap:24px}.feature-card h3{font-size:25px}.feature-visual{max-width:380px;justify-self:center}.password-art>span{font-size:19px;letter-spacing:2px}.password-art .icon{width:20px;height:20px}.offline-art>svg{width:74px;height:74px}.offline-badge{font-size:9px;padding:5px 9px;margin-top:15px;gap:6px}.offline-badge i{width:4px;height:4px}.art-caption{max-width:100%;font-size:9px}}
+@media(max-width:800px){.feature-grid{grid-template-columns:1fr}.feature-card{grid-template-rows:39px auto auto 220px;gap:24px}.feature-card h3{font-size:25px}.feature-visual{max-width:380px;justify-self:center}.offline-art>svg{width:74px;height:74px}.offline-badge{font-size:9px;padding:5px 9px;margin-top:15px;gap:6px}.offline-badge i{width:4px;height:4px}.art-caption{max-width:100%;font-size:9px}}
 
 .hero .eyebrow{text-transform:none;font-size:11px;letter-spacing:.25px}
 @media(max-width:540px){.hero .eyebrow{font-size:9px;letter-spacing:.1px}}
