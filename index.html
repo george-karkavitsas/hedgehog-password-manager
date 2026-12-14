@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b110e">
 <title>Hedgehog — Your passwords. Secured on your device.</title>
-<meta name="description" content="Keep your passwords, card details and private notes encrypted on your Android device. Discover Hedgehog password manager for Android.">
+<meta name="description" content="Hedgehog is an offline password manager for Android with AES-256-GCM encryption, Argon2id passphrase protection and encrypted backups.">
 <link rel="canonical" href="https://www.hedgehogpasswordmanager.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hedgehog — Your passwords. Secured on your device.">
@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=7b96f7a606">
+<link rel="stylesheet" href="styles.css?v=573a47db2c">
 <script src="script.js" defer></script>
 </head>
 <body>
@@ -79,14 +79,26 @@
 </div></div></section>
 <section class="privacy section-space" id="privacy" aria-labelledby="privacy-title"><div class="container privacy-layout">
 <div class="privacy-copy"><p class="eyebrow">PRIVATE SHOULD MEAN PRIVATE.</p><h2 id="privacy-title">Your secrets are<br>safe with <span>you.</span></h2><p class="section-intro">Hedgehog is built around a simple principle: the information you store belongs to you.</p>
-<div class="privacy-point"><span class="light-icon"><svg class="icon" aria-hidden="true"><use href="#lock"/></svg></span><div><h3>Encrypted on your device</h3><p>Your passwords, card details and private notes are saved on your device using AES-256 encryption.</p></div></div>
-<div class="privacy-point"><span class="light-icon"><svg class="icon" aria-hidden="true"><use href="#eye"/></svg></span><div><h3>Zero knowledge. By design.</h3><p>Your master password is not stored by Hedgehog. It helps generate your encryption key, so only you can decrypt your data.</p></div></div>
+<div class="privacy-point"><span class="light-icon"><svg class="icon" aria-hidden="true"><use href="#lock"/></svg></span><div><h3>Encrypted on your device</h3><p>Hedgehog uses AES-256-GCM to encrypt your passwords, card details and private notes on your Android device.</p></div></div>
+<div class="privacy-point"><span class="light-icon"><svg class="icon" aria-hidden="true"><use href="#eye"/></svg></span><div><h3>Zero knowledge. By design.</h3><p>Your PIN and passphrase stay on your device. Even when you back up your vault, Hedgehog can’t read your saved passwords.</p></div></div>
 </div>
-<div class="encryption-diagram"><div class="diagram-heading"><span class="status-dot"></span>AN EXTRA LAYER OF PROTECTION</div>
-<div class="factor"><span class="diagram-icon"><svg class="icon" aria-hidden="true"><use href="#key"/></svg></span><div><small>FACTOR 01</small><strong>Your master password</strong></div><span class="factor-dots">••••••</span></div>
-<div class="diagram-connector">+</div>
-<div class="factor"><span class="diagram-icon"><svg class="icon" aria-hidden="true"><use href="#shield"/></svg></span><div><small>FACTOR 02</small><strong>A unique security code</strong></div><svg class="icon factor-check"><use href="#check"/></svg></div>
-<div class="diagram-line"></div><div class="encrypted-result"><div class="result-lock"><svg class="icon" aria-hidden="true"><use href="#lock"/></svg></div><h3>Two-factor encryption</h3><p>Two independent pieces.<br>One key to protect your data.</p><span>2FE ENCRYPTION KEY</span></div><p class="diagram-note">Two-factor encryption (2FE) describes how your encryption key is formed.</p>
+<div class="encryption-diagram">
+  <div class="diagram-heading"><span class="status-dot"></span>ENVELOPE ENCRYPTION</div>
+  <p class="diagram-intro">Hedgehog encrypts your vault and protects its encryption key separately.</p>
+  <div class="factor">
+    <span class="diagram-icon"><svg class="icon" aria-hidden="true"><use href="#key"/></svg></span>
+    <div><strong>PIN unlock</strong><p>Your PIN works with a device key held in Android Keystore.</p></div>
+  </div>
+  <div class="factor">
+    <span class="diagram-icon"><svg class="icon" aria-hidden="true"><use href="#shield"/></svg></span>
+    <div><strong>Passphrase recovery</strong><p>Argon2id makes every passphrase guess take more time and memory.</p></div>
+  </div>
+  <div class="diagram-line" aria-hidden="true"></div>
+  <div class="encrypted-result">
+    <div class="result-lock"><svg class="icon" aria-hidden="true"><use href="#lock"/></svg></div>
+    <h3>AI and Quantum resistance</h3>
+    <p>Generate a 6- or 20-word random passphrase. Choose 20 words for extra protection against future quantum guessing.</p>
+  </div>
 </div></div></section>
 <section class="app-section section-space" id="screenshots" aria-labelledby="app-title"><div class="container">
 <div class="section-heading"><div><p class="eyebrow">A CLOSER LOOK</p><h2 id="app-title">Small app.<br>Thoughtful essentials.</h2></div></div>
